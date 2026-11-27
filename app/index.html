@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hearthline — a household budget that stays honest</title>
+  <meta name="description" content="Hearthline is a calm, working household budget: track transactions, keep category budgets, read trends, and plan savings without leaving your browser.">
+  <meta name="color-scheme" content="light">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/main.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="topbar-main">
+        <a class="brand" href="#/overview" data-route="overview" aria-label="Hearthline, go to overview">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+            <path d="M5.5 18.5 20 6l14.5 12.5v14a2 2 0 0 1-2 2h-25a2 2 0 0 1-2-2z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+            <path d="M12.5 22h15M12.5 27.5h9.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-text">Hearthline<small>household budget</small></span>
+        </a>
+        <div class="topbar-tools">
+          <span class="period-note" id="period-note"></span>
+          <label class="month-field" for="month-select"><span>Month</span>
+            <select id="month-select" aria-label="Choose budget month"></select>
+          </label>
+        </div>
+      </div>
+      <nav class="nav" id="nav" aria-label="Main sections">
+        <a href="#/overview" data-route="overview">Overview</a>
+        <a href="#/transactions" data-route="transactions">Transactions</a>
+        <a href="#/budgets" data-route="budgets">Budgets</a>
+        <a href="#/reports" data-route="reports">Trends</a>
+        <a href="#/planning" data-route="planning">Planning</a>
+        <a href="#/guide" data-route="guide">Guide</a>
+      </nav>
+    </header>
+
+    <main id="view"></main>
+
+    <footer class="footer">
+      <span>Hearthline · built for the quiet work of keeping a household.</span>
+      <span>Your entries and edits stay in this browser.</span>
+    </footer>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
